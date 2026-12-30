@@ -5,8 +5,8 @@
      Example: https://docs.google.com/document/d/ABC123/copy
      When a doc link is blank, teachers get the Word file from this site. */
 window.AI_LINKS={
-survey:'',
-guideline:'',
-planner:'',
-disclosure:''
+survey:'https://docs.google.com/forms/d/e/1FAIpQLSflVfZW59WNoDrArh-UjFRd2raUcO5OGb9dS3lQp3c-l3Zuow/viewform',
+guideline:'https://docs.google.com/document/d/1VvSiesiaRmRpxhhBAW7X92DJJZ-VPLAXpUxJwLF239o/copy',
+planner:'https://docs.google.com/document/d/1HyYmH60wUtWgPgUpn9S0gW28x5GeTkn93R7fvM6vU0Q/copy',
+disclosure:'https://docs.google.com/document/d/1Vas2WzAXcaOWMmG-at3h8fuSki7tCA-lkQggnvAKOvw/copy'
 };
